@@ -27,7 +27,7 @@ The original ADNI data are not redistributed in this package. Authorized researc
 
 ### Primary evaluation
 
-Run the main experiment with cohort-level tau thresholds:
+Run the main experiment with tau thresholds:
 
 ```bash
 python main/run.py --seed xx --save-model
